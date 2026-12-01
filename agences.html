@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>27 agences de retrait au Maroc | Asmaa Logistique</title>
+<meta name="description" content="Adresses et téléphones des 27 agences de retrait dans 26 villes du Maroc, de Tanger à Agadir. Votre colis part de Talence, votre famille le retire dans sa ville.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="27 agences de retrait au Maroc | Asmaa Logistique">
+<meta property="og:description" content="Adresses et téléphones des 27 agences de retrait dans 26 villes du Maroc, de Tanger à Agadir. Votre colis part de Talence, votre famille le retire dans sa ville.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="assets/video/ouverture.jpg">
+<meta name="theme-color" content="#0f1838">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add(window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'calme' : 'mouvement');</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/donnees.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</head>
+<body class="page-agences">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<div class="apercu"><strong>Aperçu</strong> préparé pour Asmaa Logistique. Les prix et les dates marqués « exemple » attendent les vrais chiffres.</div>
+<header class="entete">
+  <div class="pilule">
+    <a class="marque" href="index.html" aria-label="Asmaa Logistique, accueil"><span class="marque-nom">ASMAA LOGISTIQUE</span><span class="marque-sous">France ↔ Maroc</span></a>
+    <nav class="nav" aria-label="Menu principal"><a href="departs.html">Départs</a><a href="tarifs.html">Tarifs</a><a href="agences.html" aria-current="page">Agences au Maroc</a><a href="ce-quon-envoie.html">Ce qu'on envoie</a><a href="preparer.html">Préparer son colis</a><a href="contact.html">Contact</a></nav>
+    <div class="pilule-actions">
+      <a class="btn btn-gris" href="tel:+33763345371">07 63 34 53 71</a>
+      <a class="btn btn-rouge" data-wa="W1" href="https://wa.me/33763345371" aria-label="WhatsApp : écrire à Asmaa Logistique">WhatsApp</a>
+    </div>
+    <button class="btn-menu" type="button" aria-expanded="false" aria-controls="menu-mobile">Menu</button>
+  </div>
+</header>
+<div class="menu-mobile sombre" id="menu-mobile" hidden>
+  <nav aria-label="Menu du téléphone"><a href="index.html">Accueil</a><a href="departs.html">Départs</a><a href="tarifs.html">Tarifs</a><a href="agences.html" aria-current="page">Agences au Maroc</a><a href="ce-quon-envoie.html">Ce qu'on envoie</a><a href="preparer.html">Préparer son colis</a><a href="contact.html">Contact</a></nav>
+  <div class="actions">
+    <a class="btn btn-rouge" data-wa="W1" href="https://wa.me/33763345371">Écrire sur WhatsApp</a>
+    <a class="btn btn-sombre" href="tel:+33763345371">Appeler le 07 63 34 53 71</a>
+  </div>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tete-page" data-repere-barre>
+  <div class="enveloppe">
+    <span class="surtitre">Agences au Maroc</span>
+    <h1 class="t-section remplit-titre">27 agences de retrait au Maroc : <span class="estompe">trouvez celle de votre famille</span></h1>
+    <p class="chapeau">Une adresse, un téléphone et un itinéraire pour chaque agence, dans 26 villes de Tanger à Agadir. Vous les avez avant même de déposer le colis à Talence.</p>
+  </div>
+</section>
+
+<div class="enveloppe bande-media-zone"><figure class="bande-media encoche-haut"><video data-video="agence" muted loop playsinline preload="none" poster="assets/video/agence.jpg" width="1080" height="1080" aria-label="Vue du dessus : une rue marocaine devant l'agence"></video></figure></div>
+
+
+<section class="section-serree" aria-labelledby="t-cherche" style="padding-top:0">
+  <div class="enveloppe">
+    <div class="agences-bloc" data-agences="page">
+      <div>
+        <div class="carte-reseau encoche-haut" style="position:sticky;top:100px">
+          <div class="carte-haut"><span>Réseau · 26 villes · 27 agences</span><span data-distance></span></div>
+          <div class="carte-zone"></div>
+          <div class="carte-legende"><span><i></i>Trajet depuis Talence</span><span><i class="pt-l"></i>Agence de retrait</span></div>
+        </div>
+      </div>
+      <div class="cherche">
+        <h2 class="t-petit" id="t-cherche">Tapez la ville de votre famille</h2>
+        <div class="champ">
+          <label for="a-cherche">Ville ou quartier</label>
+          <input id="a-cherche" type="search" placeholder="Ex. Fès, Hay Nahda, Bab Fès" autocomplete="off">
+        </div>
+        <div class="puces" role="group" aria-label="Filtrer par région"><button type="button" class="puce" data-region="" aria-pressed="true">Toutes</button><button type="button" class="puce" data-region="Nord" aria-pressed="false">Nord</button><button type="button" class="puce" data-region="Nord-Ouest" aria-pressed="false">Nord-Ouest</button><button type="button" class="puce" data-region="Centre-Nord" aria-pressed="false">Centre-Nord</button><button type="button" class="puce" data-region="Centre" aria-pressed="false">Centre</button><button type="button" class="puce" data-region="Oriental" aria-pressed="false">Oriental</button><button type="button" class="puce" data-region="Sud" aria-pressed="false">Sud</button><button type="button" class="puce" data-region="Sud-Est" aria-pressed="false">Sud-Est</button></div>
+        <p class="cherche-compte" aria-live="polite">27 agences</p>
+        <div class="vide-etat" hidden>
+          <p>Pas d'agence à « <span data-saisie></span> ». Écrivez-nous la ville : on vous dit quelle agence est la plus proche.</p>
+          <div class="actions"><a class="btn btn-rouge" href="https://wa.me/33763345371">Demander l'agence la plus proche</a></div>
+        </div>
+        <div class="fiches"></div>
+        <p class="micro">Adresses et numéros relevés sur le dépliant « Nos agences au Maroc » d'Asmaa Logistique. <span class="question">Réseau propre ou partenaire, nom de l'enseigne à chercher sur place, numéros relevés sur photo (surtout Casablanca I et Azrou) : à confirmer.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc-sombre sombre languette-haut section" aria-labelledby="t-retrait">
+  <div class="enveloppe deux-col deux-col-inegal">
+    <div data-retour>
+      <span class="surtitre">Le retrait, côté famille</span>
+      <h2 class="t-section" id="t-retrait">Votre famille appelle l'agence, puis se déplace</h2>
+      <p class="chapeau" style="margin-top:22px">Le numéro de chaque agence est sur sa fiche. Un appel lui évite de se déplacer pour rien.</p>
+      <div class="actions" style="margin-top:26px"><a class="btn btn-rouge" data-wa="W18" href="https://wa.me/33763345371">Demander ce qu'il faut apporter</a></div>
+      <p class="micro-retour" aria-live="polite"></p>
+    </div>
+    <ol class="liste-num">
+      <li><div><h3>Au dépôt, vous donnez ses coordonnées</h3><p>Le nom, la ville et le téléphone de la personne qui retire.</p></div></li>
+      <li><div><h3>Elle appelle l'agence</h3><p>À partir de la date d'arrivée prévue. <span class="question">L'agence la prévient-elle, par appel ou SMS : à confirmer.</span></p></div></li>
+      <li><div><h3>Elle se présente à l'agence</h3><p><span class="question">Pièces à apporter (pièce d'identité, reçu ou code), retrait par un proche, durée de garde du colis : à confirmer.</span></p></div></li>
+      <li><div><h3>Elle vérifie le carton devant l'agent</h3><p>Et signale les dégâts avant de signer ou de partir.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="t-ailleurs">
+  <div class="enveloppe deux-col">
+    <div data-retour>
+      <span class="surtitre">Une ville sans agence</span>
+      <h2 class="t-moyen" id="t-ailleurs">Votre famille habite ailleurs ? Demandez l'agence la plus proche</h2>
+      <p class="chapeau" style="margin-top:18px">Les 26 villes vont de Tanger à Agadir et de Taourirt à Safi. Si la ville de votre famille n'y est pas, dites-nous laquelle : on vous indique l'agence la plus proche. <span class="question">Retrait ou livraison possible pour une ville sans agence : à confirmer.</span></p>
+      <div class="actions" style="margin-top:22px"><a class="btn btn-gris" data-wa="W16" href="https://wa.me/33763345371">Demander l'agence la plus proche</a></div>
+      <p class="micro-retour" aria-live="polite"></p>
+    </div>
+    <div id="villes">
+      <h2 class="t-moyen">Envoyer un colis dans une ville précise</h2>
+      <ul class="liste-simple" style="columns:2;column-gap:28px;display:block;margin-top:22px"><li><a class="lien" href="agences.html#agence-agadir">Colis Bordeaux Agadir</a></li><li><a class="lien" href="agences.html#agence-azrou">Colis Bordeaux Azrou</a></li><li><a class="lien" href="agences.html#agence-beni-mellal">Colis Bordeaux Béni Mellal</a></li><li><a class="lien" href="agences.html#agence-berrechid">Colis Bordeaux Berrechid</a></li><li><a class="lien" href="colis-bordeaux-casablanca.html">Colis Bordeaux Casablanca</a></li><li><a class="lien" href="agences.html#agence-el-jadida">Colis Bordeaux El Jadida</a></li><li><a class="lien" href="agences.html#agence-errachidia">Colis Bordeaux Errachidia</a></li><li><a class="lien" href="colis-bordeaux-fes.html">Colis Bordeaux Fès</a></li><li><a class="lien" href="agences.html#agence-fquih-ben-salah">Colis Bordeaux Fquih Ben Salah</a></li><li><a class="lien" href="agences.html#agence-kelaa-des-sraghna">Colis Bordeaux Kelaa des Sraghna</a></li><li><a class="lien" href="agences.html#agence-kenitra">Colis Bordeaux Kénitra</a></li><li><a class="lien" href="agences.html#agence-khemisset">Colis Bordeaux Khémisset</a></li><li><a class="lien" href="agences.html#agence-khouribga">Colis Bordeaux Khouribga</a></li><li><a class="lien" href="agences.html#agence-ksar-el-kebir">Colis Bordeaux Ksar El Kébir</a></li><li><a class="lien" href="agences.html#agence-larache">Colis Bordeaux Larache</a></li><li><a class="lien" href="agences.html#agence-marrakech">Colis Bordeaux Marrakech</a></li><li><a class="lien" href="agences.html#agence-meknes">Colis Bordeaux Meknès</a></li><li><a class="lien" href="agences.html#agence-mohammedia">Colis Bordeaux Mohammedia</a></li><li><a class="lien" href="agences.html#agence-rabat">Colis Bordeaux Rabat</a></li><li><a class="lien" href="agences.html#agence-safi">Colis Bordeaux Safi</a></li><li><a class="lien" href="agences.html#agence-settat">Colis Bordeaux Settat</a></li><li><a class="lien" href="agences.html#agence-sidi-slimane">Colis Bordeaux Sidi Slimane</a></li><li><a class="lien" href="agences.html#agence-souk-sebt">Colis Bordeaux Souk Sebt</a></li><li><a class="lien" href="agences.html#agence-tanger">Colis Bordeaux Tanger</a></li><li><a class="lien" href="agences.html#agence-taourirt">Colis Bordeaux Taourirt</a></li><li><a class="lien" href="agences.html#agence-tinghir">Colis Bordeaux Tinghir</a></li></ul>
+      <p class="micro">Fès et Casablanca ont leur page. Pour les autres villes, le lien ouvre la fiche de l'agence.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="final sombre encoche-centre">
+  <div class="enveloppe">
+    <div class="final-appel" data-retour><h2 class="t-section">Votre carton est prêt ? Dites-nous la ville.</h2>
+<p>On vous répond avec la date du prochain départ et nos tarifs.</p>
+<div class="actions">
+  <a class="btn btn-rouge" data-wa="W1" href="https://wa.me/33763345371">Écrire sur WhatsApp</a>
+  <a class="btn btn-sombre" href="tel:+33763345371">Appeler le 07 63 34 53 71</a>
+</div>
+<p class="micro-retour" aria-live="polite"></p></div>
+    <div class="pied">
+      <div class="pied-intro">
+        <a class="marque" href="index.html" aria-label="Asmaa Logistique, accueil"><span class="marque-nom">ASMAA LOGISTIQUE</span><span class="marque-sous">France ↔ Maroc</span></a>
+        <p>Colis de Talence vers 26 villes du Maroc, retrait dans 27 agences.</p>
+        <p>Dépôt : 11 rue Alfred de Musset, 33400 Talence · <a class="lien" data-itineraire href="https://www.google.com/maps/dir/?api=1&amp;destination=11%20rue%20Alfred%20de%20Musset%2033400%20Talence">Itinéraire</a><br>Horaires du dépôt : appelez avant de venir.</p>
+        <p class="devise">« Plus qu'un transport, une confiance. »</p>
+      </div>
+      <div><h2>Le site</h2><ul><li><a href="departs.html">Départs</a></li><li><a href="tarifs.html">Tarifs</a></li><li><a href="agences.html">Agences au Maroc</a></li><li><a href="ce-quon-envoie.html">Ce qu'on envoie</a></li><li><a href="preparer.html">Préparer son colis</a></li><li><a href="contact.html">Contact</a></li><li><a href="mentions-legales.html">Mentions légales</a></li></ul></div>
+      <div><h2>Envoyer un colis vers</h2><ul><li><a href="colis-bordeaux-casablanca.html">Casablanca</a></li><li><a href="agences.html#agence-rabat">Rabat</a></li><li><a href="agences.html#agence-tanger">Tanger</a></li><li><a href="colis-bordeaux-fes.html">Fès</a></li><li><a href="agences.html#agence-marrakech">Marrakech</a></li><li><a href="agences.html#agence-agadir">Agadir</a></li><li><a href="agences.html#villes">Toutes les villes</a></li></ul></div>
+      <div><h2>Nous joindre</h2><ul><li><a href="tel:+33763345371">07 63 34 53 71</a></li><li><a href="tel:+33602636214">06 02 63 62 14</a></li><li><a data-wa="W1" href="https://wa.me/33763345371">WhatsApp</a></li><li><a href="https://www.facebook.com/profile.php?id=61597070368650" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+    </div>
+  </div>
+  <div class="enveloppe pied-bas">
+    <span>© 2026 Asmaa Logistique · <a href="mentions-legales.html">Mentions légales</a> · Site réalisé par AXEN (mention à confirmer)</span>
+    <span>Maquette du 1er décembre 2026</span>
+  </div>
+</footer>
+<div class="barre-mobile" role="region" aria-label="Prochain départ et contact">
+  <p class="info">Prochain départ <span data-v="date-depart-courte">jeu. 3 déc.</span> · <span data-v="prix-kg">2 €</span>/kg, min. <span data-v="minimum-euros">20 €</span><br><span class="ex" data-ex="departs">exemple</span></p>
+  <a class="btn btn-rouge" data-wa="W1" href="https://wa.me/33763345371">WhatsApp</a>
+  <a class="btn btn-sombre" href="tel:+33763345371">Appeler</a>
+</div>
+</body>
+</html>
